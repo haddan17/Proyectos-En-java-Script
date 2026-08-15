@@ -1,0 +1,13 @@
+{
+    "nombre": "Haddan Valencia",
+    "edad": 21,
+    "estudiante": false,
+    "direccion":{
+        "calle": "Carrera azores",
+        "manzana": 12,
+        "ciudad":"Ciudad Guayana",
+        "casa": 34
+
+    },
+    "telefonos": ["0412-9801789","0424-9487659"]
+}

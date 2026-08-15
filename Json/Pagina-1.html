@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Json</title>
+</head>
+<body>
+    <div id = "Nombre"></div>
+    <script>
+
+        /*let miPersona = { video 57
+            "nombre": "Haddan Valencia",
+            "edad": 21,
+            "estudiante": false,
+            "direccion":{
+                "calle": "Carrera azores",
+                "manzana": 12,
+                "ciudad":"Ciudad Guayana",
+                "casa": 34
+
+            },
+            "telefonos": ["0412-9801789","0424-9487659"]
+}
+    let elementoTexto = document.getElementById("Nombre");
+    elementoTexto.textContent = miPersona.nombre;*/
+
+    let datosJson;
+    let xhr = new XMLHttRequest();
+    xhr.open('GET','Peersona.json',false);
+    xhr.responType = 'json';
+    xhr.onload = function(){
+        if(xhr.status === 200){
+            datosJson = xhr.response;
+            let elementoTexto = document.getElementById("Nombre");
+            elementoTexto.textContent = datosJson.nombre;
+
+        }else{
+            xhr.send();
+        }
+    }
+    </script>
+</body>
+</html>

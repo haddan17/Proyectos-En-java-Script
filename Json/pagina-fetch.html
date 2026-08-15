@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON</title>
+</head>
+<body>
+    <div id = 'nombre'></div>
+    <script>
+        let datosJson;
+        fetch('Peersona.json')//Funcion fetch (traer);
+        .then(res => res.json())//Funcion then (entonces) recibe como parametro la respuesta del servidor que proviene de la solicitud fecth;
+        .then((salida) => {
+            datosJson = salida;
+            let elementoTexto = document.getElementById('nombre');
+            elementoTexto.textContent = datosJson.nombre = datosJson.direccion.calle;
+        })
+        .catch(function(error) {alert(error)});//Funcion catch (atrapar) recibe como parametro el error en caso de que la solicitud falle;
+    </script>
+</body>
+</html>

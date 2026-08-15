@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let palabra = 'JavaScript';
+        document.write('La palabra es: ' + palabra + '<br>');
+        // Ver longitud de un texto
+        document.write('La longitud de la palabra es: ' + palabra.length + '<br>');
+
+        // Ver caracteres especificos de un texto
+        document.write('Primeras cuatro letras: ' + palabra.slice(0,4)+'<br>');
+
+          // Ver caracteres especificos de un texto
+        document.write('Primeras cuatro letras: ' + palabra.substring(0,5)+'<br>');
+
+        // Cambiar valores en un texto
+        let saludo = 'Hola a todos';
+        saludo = saludo.replace('hola', 'adios');
+        document.write(saludo + '<br>');
+
+        //Poner en mayusculas
+        document.write('en mayusculas: ', palabra.toUpperCase());
+        
+        //Poner en minusculas
+        document.write('<br> en minusculas: ', palabra.toLowerCase());
+
+        //Unir textos
+        let palabra2 = ' Curso de ';
+        document.write('<br>Texto unido: ', palabra2.concat(palabra));
+
+        //acortar espacios entre textos izquierda
+        let palabra3 = '       hola      ';
+        document.write(palabra3 + '<br>');
+        document.write(palabra3.trimStart(),'<br>');
+        document.write(palabra3.trimEnd(),'<br>');
+        document.write(palabra3.trim()  ,'<br>');
+
+        //Cortar cantidad de caracteres
+        document.write(palabra.split('Script')+'<br>');
+
+
+    
+    </script>
+    </script>
+</body>
+</html>
